@@ -1,0 +1,31 @@
+{
+  "manifest_version": 2,
+  "name": "Cursor Magic FX",
+  "version": "1.0",
+  "description": "Amazing animated cursor effects with snow, shining stars, skull follower and motion glow.",
+  
+  "permissions": [
+    "activeTab",
+    "tabs"
+  ],
+
+  "background": {
+    "scripts": ["background.js"]
+  },
+
+  "browser_action": {
+    "default_title": "Cursor Magic FX"
+  },
+
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+
+  "applications": {
+    "gecko": {
+      "id": "cursor-magic-fx@hacksudo.com",
+      "strict_min_version": "109.0"
+    }
+  }
+}
